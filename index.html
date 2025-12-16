@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - FinBytes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo-section">
+                <h1>FinBytes</h1>
+                <p>Your Daily Business Intelligence</p>
+            </div>
+            <div class="datetime" id="datetime"></div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-content">
+            <a href="home.html" class="active">Home</a>
+            <a href="technology.html">Technology</a>
+            <a href="policy.html">Policy</a>
+            <a href="about.html">About</a>
+
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="hero">
+            <div class="news-ticker">
+                <h2>Latest Headlines</h2>
+                <div class="ticker-wrapper">
+                    <div class="ticker-content">
+                        <div class="ticker-item">
+                            <h3>Federal Reserve Signals Potential Rate Cuts in Q2 2025</h3>
+                            <span class="time">2 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>AI Startup Cerebrix Files for $4.5B IPO on NASDAQ</h3>
+                            <span class="time">3 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Renewable Energy Investments Hit Record $500B Globally</h3>
+                            <span class="time">5 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Tech Giants Face New Antitrust Scrutiny in European Union</h3>
+                            <span class="time">6 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Bitcoin Stabilizes Above $95K as Institutional Demand Grows</h3>
+                            <span class="time">7 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Asian Markets Rally on Strong Manufacturing Data from China</h3>
+                            <span class="time">8 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Holiday Retail Sales Exceed Expectations by 12% This Season</h3>
+                            <span class="time">9 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Housing Market Shows Signs of Recovery in Major US Cities</h3>
+                            <span class="time">10 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Federal Reserve Signals Potential Rate Cuts in Q2 2025</h3>
+                            <span class="time">2 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>AI Startup Cerebrix Files for $4.5B IPO on NASDAQ</h3>
+                            <span class="time">3 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Renewable Energy Investments Hit Record $500B Globally</h3>
+                            <span class="time">5 hours ago</span>
+                        </div>
+                        <div class="ticker-item">
+                            <h3>Tech Giants Face New Antitrust Scrutiny in European Union</h3>
+                            <span class="time">6 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel">
+                <h2>FinByte of the Day</h2>
+                <button class="carousel-arrow prev" onclick="changeSlide(-1)">‹</button>
+                <button class="carousel-arrow next" onclick="changeSlide(1)">›</button>
+                <div class="carousel-slides">
+                    <div class="slide active"
+                        style="background-image: url('https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=800');">
+                        <div class="slide-content">
+                            <span class="category">Technology</span>
+                            <h3>AI Revolution Transforms Financial Services Industry</h3>
+                            <p>Major banks deploy advanced AI systems for risk assessment and customer service.</p>
+                            <span class="time">Today, 9:30 AM</span>
+                        </div>
+                    </div>
+                    <div class="slide"
+                        style="background-image: url('https://images.unsplash.com/photo-1559526324-4b87b5e36e44?w=800');">
+                        <div class="slide-content">
+                            <span class="category">Markets</span>
+                            <h3>Global Markets Surge on Strong Economic Optimism</h3>
+                            <p>Strong earnings drive major indices to new highs worldwide.</p>
+                            <span class="time">Today, 8:15 AM</span>
+                        </div>
+                    </div>
+                    <div class="slide"
+                        style="background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800');">
+                        <div class="slide-content">
+                            <span class="category">Policy</span>
+                            <h3>New Trade Agreement Reshapes Global Commerce</h3>
+                            <p>Historic multilateral trade pact promises to reduce tariffs.</p>
+                            <span class="time">Today, 7:00 AM</span>
+                        </div>
+                    </div>
+                    <div class="slide"
+                        style="background-image: url('https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=800');">
+                        <div class="slide-content">
+                            <span class="category">Technology</span>
+                            <h3>Quantum Computing Breakthrough Promises Revolution</h3>
+                            <p>Tech giants achieve quantum advantage in financial modeling.</p>
+                            <span class="time">Today, 6:45 AM</span>
+                        </div>
+                    </div>
+                    <div class="slide"
+                        style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800');">
+                        <div class="slide-content">
+                            <span class="category">Markets</span>
+                            <h3>Sustainable Finance Surpasses $10 Trillion</h3>
+                            <p>ESG investment vehicles continue explosive growth.</p>
+                            <span class="time">Today, 6:00 AM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-nav">
+                    <span class="carousel-dot active" onclick="goToSlide(0)"></span>
+                    <span class="carousel-dot" onclick="goToSlide(1)"></span>
+                    <span class="carousel-dot" onclick="goToSlide(2)"></span>
+                    <span class="carousel-dot" onclick="goToSlide(3)"></span>
+                    <span class="carousel-dot" onclick="goToSlide(4)"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="top-stories">
+                <h2>Top Stories</h2>
+                <div class="stories-grid">
+                    <div class="story-card">
+                        <div class="story-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=400');">
+                        </div>
+                        <div class="story-content">
+                            <h3>Electric Vehicle Market Accelerates with New Battery Tech</h3>
+                            <p>Breakthrough in solid-state batteries promises 1000-mile range.</p>
+                            <span class="time">4 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=400');">
+                        </div>
+                        <div class="story-content">
+                            <h3>Climate Finance Reaches Trillion-Dollar Milestone</h3>
+                            <p>Global investment in sustainable infrastructure surpasses threshold.</p>
+                            <span class="time">5 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1563986768609-322da13575f3?w=400');">
+                        </div>
+                        <div class="story-content">
+                            <h3>Fintech Startups Attract Record Venture Capital</h3>
+                            <p>Digital banking platforms secure $85B in funding.</p>
+                            <span class="time">6 hours ago</span>
+                        </div>
+                    </div>
+                    <div class="story-card">
+                        <div class="story-image"
+                            style="background-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=400');">
+                        </div>
+                        <div class="story-content">
+                            <h3>Supply Chain Resilience Becomes Top Priority</h3>
+                            <p>Companies invest billions in diversified sourcing.</p>
+                            <span class="time">8 hours ago</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="sidebar">
+                <h2>Featured Profile</h2>
+                <div class="featured-profile">
+                    <div class="profile-image"
+                        style="background-image: url('https://monomousumi.com/wp-content/uploads/RTR2OBQW-e1575610903482.jpeg');">
+                    </div>
+                    <h3>Ratan Tata: Architect of India’s Ethical Industrial Legacy</h3>
+                    <p>Ratan Tata on building a global enterprise defined by integrity and long-term vision.
+                    </p>
+                    <a href="#profile" class="read-more">Read Full Profile</a>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About FinBytes</h3>
+                <p>Your trusted source for business intelligence and market analysis.</p>
+                <div class="social-links">
+                    <a href="#twitter">𝕏</a>
+                    <a href="#linkedin">in</a>
+                    <a href="#facebook">f</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Sections</h3>
+                <ul>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="technology.html">Technology</a></li>
+                    <li><a href="policy.html">Policy</a></li>
+                    <li><a href="home.html">Home</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Company</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#careers">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Legal</h3>
+                <ul>
+                    <li><a href="#terms">Terms</a></li>
+                    <li><a href="#privacy">Privacy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FinBytes. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
